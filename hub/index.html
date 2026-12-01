@@ -292,6 +292,20 @@ section {
   margin-bottom: 24px;
 }
 
+/* Recruiter copilot embed */
+.copilot-note {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+.embed iframe {
+  display: block;
+  width: 100%;
+  height: 224px;
+  border: 0;
+  background: transparent;
+}
+
 /* Selected work */
 .work-list {
   display: flex;
@@ -666,7 +680,8 @@ gtag("config", "G-P8D6TF0P1C");
     </div>
 
     <nav class="nav" aria-label="Sections">
-      <a href="#work" class="active">Selected work</a>
+      <a href="#copilot" class="active">Recruiter copilot</a>
+      <a href="#work">Selected work</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#writing">Writing</a>
@@ -702,6 +717,14 @@ gtag("config", "G-P8D6TF0P1C");
   </aside>
 
   <main id="content" class="content">
+    <section id="copilot" aria-labelledby="h-copilot">
+      <h2 id="h-copilot" class="sec-label">Recruiter copilot</h2>
+      <p class="copilot-note">Paste a job description or pick a sample role for a short pitch grounded in my work profile. <a href="https://github.com/SulthanZahran1/jd-pitcher" rel="noopener">Source</a></p>
+      <div class="embed">
+        <iframe id="recruit-frame" src="/recruit/?embed=1" title="Recruiter copilot"></iframe>
+      </div>
+    </section>
+
     <section id="work" aria-labelledby="h-work">
       <h2 id="h-work" class="sec-label">Selected work</h2>
       <div class="work-list">
@@ -947,6 +970,26 @@ gtag("config", "G-P8D6TF0P1C");
 
 <script>
 (() => {
+  // Auto-size same-origin /recruit iframe
+  const frame = document.getElementById('recruit-frame');
+  const fitFrame = () => {
+    if (!frame) return;
+    try {
+      const h = frame.contentDocument?.documentElement?.scrollHeight || 0;
+      if (h > 0) frame.style.height = h + 'px';
+    } catch {}
+  };
+  if (frame) {
+    frame.addEventListener('load', fitFrame);
+    window.addEventListener('resize', fitFrame);
+    window.addEventListener('message', (e) => {
+      if (e.origin !== window.location.origin) return;
+      if (e.data && e.data.type === 'recruit-resize' && typeof e.data.height === 'number' && e.data.height > 0) {
+        frame.style.height = e.data.height + 'px';
+      }
+    });
+  }
+
   // Click-to-copy email
   const btn = document.getElementById('copy-email');
   const state = document.getElementById('copy-state');

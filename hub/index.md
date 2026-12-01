@@ -17,6 +17,10 @@ Currently building AI agents at an AI software company (remote) and smart-factor
 - Stack: Rust, TypeScript, Go, Python, C#, PostgreSQL, MongoDB, Redis, Docker, Traefik
 - Links: [CV (PDF)](https://zahranm.cloud/cv.pdf), [GitHub](https://github.com/SulthanZahran1), [LinkedIn](https://www.linkedin.com/in/sulthan-zahran-ui), [Email](mailto:zsulthan9@gmail.com)
 
+## Recruiter copilot
+
+Paste a job description or pick a sample role at [zahranm.cloud/recruit/](https://zahranm.cloud/recruit/) for a short pitch grounded in my work profile ([source](https://github.com/SulthanZahran1/jd-pitcher)).
+
 ## Selected work
 
 ### sambungapi (AI software company, primary engineer)
