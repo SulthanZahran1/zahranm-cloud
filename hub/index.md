@@ -11,7 +11,7 @@ AI engineer, Indonesia (UTC+7).
 
 Building AI agents and the systems they run on: tool gateways, runtimes, observability, and mutation testers.
 
-Currently building AI agents at an AI software company (remote) and smart-factory software at LG Sinarmas.
+Currently at Metatech on AI agents (remote) and LG Sinarmas on smart-factory software.
 
 - Focus: AI agents, tool use, MCP, LLM observability, evals, RAG, voice pipelines, mutation testing
 - Stack: Rust, TypeScript, Go, Python, C#, PostgreSQL, MongoDB, Redis, Docker, Traefik
@@ -23,13 +23,13 @@ Paste a job description or pick a sample role at [zahranm.cloud/recruit/](https:
 
 ## Selected work
 
-### sambungapi (AI software company, primary engineer)
+### sambungapi (Metatech, primary engineer)
 
 OAuth tool gateway in Rust for Google, Microsoft, GitHub, Slack, Notion, Linear, and Jira. Unseals AES-256-GCM tokens per call with idempotency keys and a transactional outbox.
 
 Stack: Rust, Axum, PostgreSQL, OAuth 2.0, AES-256-GCM.
 
-### Bella runtime and observability (AI software company, core engineer)
+### Bella runtime and observability (Metatech, core engineer)
 
 Company-wide AI assistant on WhatsApp, Lark, Teams, and web. TypeScript runtime with role-gated tools, trace waterfalls, token cost tracking, and review-to-eval datasets.
 
@@ -55,7 +55,7 @@ Stack: C#, .NET, SQL Server, Oracle, Python, LangChain.
 
 ## Experience
 
-- **Software engineer, AI agents.** An AI software company, part-time, remote. Now.
+- **Software engineer, AI agents.** Metatech, part-time, remote. Now.
   `sambungapi` OAuth gateway, Bella's TypeScript agent runtime, messaging bridge, and observability console.
 - **Software engineer, smart factory.** LG Sinarmas Technology Solutions, Karawang. Apr 2024 to now.
   MES, real-time dispatching, and AMHS integration in C#, .NET, and SQL. AMHS timing-diagram log analyzer and Korean to English documentation RAG.
