@@ -11,7 +11,7 @@ AI engineer, Indonesia (UTC+7).
 
 Building AI agents and the systems they run on: tool gateways, runtimes, observability, and mutation testers.
 
-Currently at Metatech on AI agents (remote) and LG Sinarmas on smart-factory software.
+Currently at Metatech building AI agents (full-time, remote). Previously smart-factory software at LG Sinarmas.
 
 - Focus: AI agents, tool use, MCP, LLM observability, evals, RAG, voice pipelines, mutation testing
 - Stack: Rust, TypeScript, Go, Python, C#, PostgreSQL, MongoDB, Redis, Docker, Traefik
@@ -55,9 +55,9 @@ Stack: C#, .NET, SQL Server, Oracle, Python, LangChain.
 
 ## Experience
 
-- **Software engineer, AI agents.** Metatech, part-time, remote. Now.
+- **Software engineer, AI agents.** Metatech, full-time, remote. Oct 2026 to now.
   `sambungapi` OAuth gateway, Bella's TypeScript agent runtime, messaging bridge, and observability console.
-- **Software engineer, smart factory.** LG Sinarmas Technology Solutions, Karawang. Apr 2024 to now.
+- **Software engineer, smart factory.** LG Sinarmas Technology Solutions, Karawang. Apr 2024 to Sep 2026.
   MES, real-time dispatching, and AMHS integration in C#, .NET, and SQL. AMHS timing-diagram log analyzer and Korean to English documentation RAG.
 - **AMHS integration specialist.** LG Energy Solution, Ochang, South Korea. Aug to Oct 2025.
   On-site integration testing and bug fixes for AGV, conveyor, and stocker subsystems against the MES before production launch.
