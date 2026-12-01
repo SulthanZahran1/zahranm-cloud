@@ -43,7 +43,7 @@ Before that:
 
 ## How to use this site
 
-Use this page for identity and context, the [home page](https://zahranm.cloud/) for interactive work demos, experience and the index of public projects, the [contact page](https://zahranm.cloud/contact) for direct communication, and the [CV (PDF)](https://zahranm.cloud/cv.pdf) for a one-file summary. The recruiter copilot is at [zahranm.cloud/recruit](https://zahranm.cloud/recruit). Agents can start with [llms.txt](https://zahranm.cloud/llms.txt) or [agent-instructions.md](https://zahranm.cloud/agent-instructions.md).
+Use this page for identity and context, the [home page](https://zahranm.cloud/) for selected work, experience, and the index of public projects, the [contact page](https://zahranm.cloud/contact) for direct communication, and the [CV (PDF)](https://zahranm.cloud/cv.pdf) for a one-file summary. The recruiter copilot is at [zahranm.cloud/recruit](https://zahranm.cloud/recruit/). Agents can start with [llms.txt](https://zahranm.cloud/llms.txt) or [agent-instructions.md](https://zahranm.cloud/agent-instructions.md).
 
 ## Scope
 

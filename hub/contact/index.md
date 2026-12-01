@@ -28,7 +28,7 @@ zsulthan9@gmail.com. I read every message myself.
 
 ## For recruiters
 
-Paste a job description into the [pitch copilot](https://zahranm.cloud/#copilot) for a short, evidence-based summary of how my work maps to the role. A sentence or two on the team and the problem is all I need to reply.
+Paste a job description into the [recruiter copilot](https://zahranm.cloud/recruit/) for a short summary of how my work maps to the role. A sentence or two on the team and the problem is all I need to reply.
 
 ## Sitemap
 

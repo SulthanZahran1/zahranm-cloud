@@ -13,7 +13,7 @@ This page describes the public hub at zahranm.cloud. Individual project sites ma
 
 ## Data collected by this hub
 
-The hub is a static nginx site. It does not provide accounts, a server-side form, a payment flow, or an authenticated data store. Fonts are self-hosted, so no third-party font requests are made. The browser may keep a short-lived local cache of public blog-feed items for up to 15 minutes. That cache remains in the visitor's browser. The home page also builds a "your visit" trace of the demos you touch. It is held only in the tab's memory: never stored or sent, and gone when you leave the page.
+The hub is a static nginx site. It does not provide accounts, a server-side form, a payment flow, or an authenticated data store. Fonts are self-hosted, so no third-party font requests are made. The browser may keep a short-lived local cache of public blog-feed items for up to 15 minutes. That cache remains in the visitor's browser.
 
 ## Analytics
 
