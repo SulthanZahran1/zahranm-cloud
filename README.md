@@ -1,8 +1,8 @@
 # zahranm-cloud
 
-Central hub (zahranm.cloud) + WriteFreely blog (blog.zahranm.cloud) deployment.
+Central hub (zahranm.dev) + WriteFreely blog (blog.zahranm.dev) deployment.
 
-The apex `zahranm.cloud` is the index of all public web properties: a hand-crafted
+The apex `zahranm.dev` is the index of all public web properties: a hand-crafted
 static HTML page served by nginx, replacing the retired Astro portfolio. The blog
 is a single-user WriteFreely instance behind Traefik.
 
@@ -25,7 +25,7 @@ cd hub
 docker compose up -d --build
 ```
 
-Serves `index.html` on port 80. Traefik routes `zahranm.cloud` to this container
+Serves `index.html` on port 80. Traefik routes `zahranm.dev` to this container
 (router `zahranm-cloud` in `~/hosted_projects/traefik/dynamic.yml`).
 
 ### Blog
@@ -35,7 +35,7 @@ cd blog
 docker compose up -d
 ```
 
-WriteFreely on `blog.zahranm.cloud`. Feed: `https://blog.zahranm.cloud/feed/`
+WriteFreely on `blog.zahranm.dev`. Feed: `https://blog.zahranm.dev/feed/`
 (consumed by the hub's "latest from the blog" section).
 
 ## Hub page details
