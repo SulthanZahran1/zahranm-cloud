@@ -1,13 +1,13 @@
 ---
 title: About Sulthan Zahran Ma'ruf, AI engineer
 description: About Sulthan Zahran Ma'ruf, an AI engineer in Indonesia building agents and the infrastructure they need in production.
-canonical_url: https://zahranm.cloud/about
+canonical_url: https://zahranm.dev/about
 last_updated: 2026-10-10
 ---
 
 # About Sulthan Zahran Ma'ruf, AI engineer
 
-Sulthan Zahran Ma'ruf is an AI engineer in Indonesia. He builds what AI agents run on: tool gateways, agent runtimes, and the traces and evals that keep them honest. Now: AI agents at Metatech (full-time, remote), previously smart-factory software at LG Sinarmas. Based in Indonesia (UTC+7). [CV (PDF)](https://zahranm.cloud/cv.pdf).
+Sulthan Zahran Ma'ruf is an AI engineer in Indonesia. He builds what AI agents run on: tool gateways, agent runtimes, and the traces and evals that keep them honest. Now: AI agents at Metatech (full-time, remote), previously smart-factory software at LG Sinarmas. Based in Indonesia (UTC+7). [CV (PDF)](https://zahranm.dev/cv.pdf).
 
 ## Agents and infrastructure
 
@@ -20,7 +20,7 @@ Sulthan Zahran Ma'ruf is an AI engineer in Indonesia. He builds what AI agents r
 ## Open source
 
 - Mutation testers for Rust, Go and Dart ([rust_mutant](https://github.com/SulthanZahran1/rust_mutant), [gopher_mutant](https://github.com/SulthanZahran1/gopher_mutant), [dart-mutant](https://github.com/SulthanZahran1/dart-mutant)). Coding agents write a lot of tests; mutation testing plants small bugs and checks whether the tests notice; rust_mutant then compares the LLVM IR of surviving mutants to mark equivalent ones. rust_mutant is on [crates.io](https://crates.io/crates/rust-mutant).
-- honjang: an English–Korean voice translator that picks the speech level for who you're talking to: 해요체 or 합쇼체, plus an auto mode that chooses between them. It waits for Deepgram's end-of-utterance signal (1.2 s of silence), translates the whole reply, then speaks it clause by clause; streaming LLM tokens into TTS is the planned next step (ADR-0004). [Live demo](https://honjang.zahranm.cloud), [source](https://github.com/SulthanZahran1/honjang).
+- honjang: an English–Korean voice translator that picks the speech level for who you're talking to: 해요체 or 합쇼체, plus an auto mode that chooses between them. It waits for Deepgram's end-of-utterance signal (1.2 s of silence), translates the whole reply, then speaks it clause by clause; streaming LLM tokens into TTS is the planned next step (ADR-0004). [Live demo](https://honjang.zahranm.dev), [source](https://github.com/SulthanZahran1/honjang).
 
 Skills. AI: AI agents, tool use and MCP, RAG, LLM observability, voice pipelines, evals and mutation testing. Languages and infrastructure: Rust, Go, TypeScript, Python, C#, SQL, PostgreSQL, MongoDB, Redis, Docker, Traefik.
 
@@ -43,7 +43,7 @@ Before that:
 
 ## How to use this site
 
-Use this page for identity and context, the [home page](https://zahranm.cloud/) for selected work, experience, and the index of public projects, the [contact page](https://zahranm.cloud/contact) for direct communication, and the [CV (PDF)](https://zahranm.cloud/cv.pdf) for a one-file summary. The recruiter copilot is at [zahranm.cloud/recruit](https://zahranm.cloud/recruit/). Agents can start with [llms.txt](https://zahranm.cloud/llms.txt) or [agent-instructions.md](https://zahranm.cloud/agent-instructions.md).
+Use this page for identity and context, the [home page](https://zahranm.dev/) for selected work, experience, and the index of public projects, the [contact page](https://zahranm.dev/contact) for direct communication, and the [CV (PDF)](https://zahranm.dev/cv.pdf) for a one-file summary. The recruiter copilot is at [zahranm.dev/recruit](https://zahranm.dev/recruit/). Agents can start with [llms.txt](https://zahranm.dev/llms.txt) or [agent-instructions.md](https://zahranm.dev/agent-instructions.md).
 
 ## Scope
 
@@ -51,7 +51,7 @@ This is a personal project hub, not a general-purpose software service. It does 
 
 ## Sitemap
 
-- [Home](https://zahranm.cloud/)
-- [Contact](https://zahranm.cloud/contact)
-- [Privacy](https://zahranm.cloud/privacy)
-- [llms.txt](https://zahranm.cloud/llms.txt)
+- [Home](https://zahranm.dev/)
+- [Contact](https://zahranm.dev/contact)
+- [Privacy](https://zahranm.dev/privacy)
+- [llms.txt](https://zahranm.dev/llms.txt)

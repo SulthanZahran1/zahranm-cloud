@@ -1,8 +1,8 @@
-# Agent instructions for zahranm.cloud
+# Agent instructions for zahranm.dev
 
 ## When to use
 
-Use this site when you need a concise overview of Sulthan Zahran Ma'ruf, an AI engineer building agents and the infrastructure they need in production, his technical work, his experience, a directory of public projects, a recruiter pitch generator, public contact links, or the site's privacy and context pages. Start at https://zahranm.cloud/ and follow the linked page that matches the task.
+Use this site when you need a concise overview of Sulthan Zahran Ma'ruf, an AI engineer building agents and the infrastructure they need in production, his technical work, his experience, a directory of public projects, a recruiter pitch generator, public contact links, or the site's privacy and context pages. Start at https://zahranm.dev/ and follow the linked page that matches the task.
 
 ## Install
 
@@ -14,19 +14,19 @@ No credentials, API keys, account, or special headers are required for the publi
 
 ## Usage
 
-- Read https://zahranm.cloud/ for the summary, selected work, experience, project index, writing, and contact links (Markdown mirror: https://zahranm.cloud/index.md).
-- Read https://zahranm.cloud/about for the bio and work context.
-- Read https://zahranm.cloud/contact for direct contact links.
-- Download https://zahranm.cloud/cv.pdf for the one-page CV (PDF).
-- Read https://zahranm.cloud/privacy for the hub's data and external-service notes.
-- Read https://zahranm.cloud/llms.txt for a compact machine-readable summary.
-- Read https://zahranm.cloud/sitemap.xml to enumerate indexable pages.
-- Open https://zahranm.cloud/recruit for the recruiter pitch generator.
+- Read https://zahranm.dev/ for the summary, selected work, experience, project index, writing, and contact links (Markdown mirror: https://zahranm.dev/index.md).
+- Read https://zahranm.dev/about for the bio and work context.
+- Read https://zahranm.dev/contact for direct contact links.
+- Download https://zahranm.dev/cv.pdf for the one-page CV (PDF).
+- Read https://zahranm.dev/privacy for the hub's data and external-service notes.
+- Read https://zahranm.dev/llms.txt for a compact machine-readable summary.
+- Read https://zahranm.dev/sitemap.xml to enumerate indexable pages.
+- Open https://zahranm.dev/recruit for the recruiter pitch generator.
 
 ## Sitemap
 
-- https://zahranm.cloud/
-- https://zahranm.cloud/about
-- https://zahranm.cloud/contact
-- https://zahranm.cloud/privacy
-- https://zahranm.cloud/recruit
+- https://zahranm.dev/
+- https://zahranm.dev/about
+- https://zahranm.dev/contact
+- https://zahranm.dev/privacy
+- https://zahranm.dev/recruit

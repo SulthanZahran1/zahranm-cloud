@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://zahranm.cloud/sitemap.xml
+Sitemap: https://zahranm.dev/sitemap.xml

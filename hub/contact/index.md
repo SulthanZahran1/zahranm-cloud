@@ -1,7 +1,7 @@
 ---
 title: Contact Sulthan Zahran Ma'ruf
 description: Contact Sulthan Zahran Ma'ruf, an AI engineer building agents and the infrastructure they need in production, by email, GitHub, or LinkedIn.
-canonical_url: https://zahranm.cloud/contact
+canonical_url: https://zahranm.dev/contact
 last_updated: 2026-10-10
 ---
 
@@ -22,16 +22,16 @@ zsulthan9@gmail.com. I read every message myself.
 
 ## CV and profiles
 
-- [CV (PDF)](https://zahranm.cloud/cv.pdf)
+- [CV (PDF)](https://zahranm.dev/cv.pdf)
 - [LinkedIn](https://www.linkedin.com/in/sulthan-zahran-ui)
 - [GitHub](https://github.com/SulthanZahran1)
 
 ## For recruiters
 
-Paste a job description into the [recruiter copilot](https://zahranm.cloud/recruit/) for a short summary of how my work maps to the role. A sentence or two on the team and the problem is all I need to reply.
+Paste a job description into the [recruiter copilot](https://zahranm.dev/recruit/) for a short summary of how my work maps to the role. A sentence or two on the team and the problem is all I need to reply.
 
 ## Sitemap
 
-- [Home](https://zahranm.cloud/)
-- [About](https://zahranm.cloud/about)
-- [Privacy](https://zahranm.cloud/privacy)
+- [Home](https://zahranm.dev/)
+- [About](https://zahranm.dev/about)
+- [Privacy](https://zahranm.dev/privacy)

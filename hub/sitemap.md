@@ -1,7 +1,7 @@
 # Sitemap
 
-- [Home](https://zahranm.cloud/): last updated 2026-10-01
-- [About](https://zahranm.cloud/about): last updated 2026-10-01
-- [Contact](https://zahranm.cloud/contact): last updated 2026-10-01
-- [Privacy](https://zahranm.cloud/privacy): last updated 2026-10-01
-- [Recruiter copilot](https://zahranm.cloud/recruit): last updated 2026-08-22
+- [Home](https://zahranm.dev/): last updated 2026-10-01
+- [About](https://zahranm.dev/about): last updated 2026-10-01
+- [Contact](https://zahranm.dev/contact): last updated 2026-10-01
+- [Privacy](https://zahranm.dev/privacy): last updated 2026-10-01
+- [Recruiter copilot](https://zahranm.dev/recruit): last updated 2026-08-22

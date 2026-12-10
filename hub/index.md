@@ -1,7 +1,7 @@
 ---
 title: Sulthan Zahran Ma'ruf, AI engineer
 description: AI engineer in Indonesia building AI agents and the production systems they run on: tool gateways, runtimes, observability, and mutation testing.
-canonical_url: https://zahranm.cloud/
+canonical_url: https://zahranm.dev/
 last_updated: 2026-12-01
 ---
 
@@ -15,11 +15,11 @@ Currently at Metatech building AI agents (full-time, remote). Previously smart-f
 
 - Focus: AI agents, tool use, MCP, LLM observability, evals, RAG, voice pipelines, mutation testing
 - Stack: Rust, TypeScript, Go, Python, C#, PostgreSQL, MongoDB, Redis, Docker, Traefik
-- Links: [CV (PDF)](https://zahranm.cloud/cv.pdf), [GitHub](https://github.com/SulthanZahran1), [LinkedIn](https://www.linkedin.com/in/sulthan-zahran-ui), [Email](mailto:zsulthan9@gmail.com)
+- Links: [CV (PDF)](https://zahranm.dev/cv.pdf), [GitHub](https://github.com/SulthanZahran1), [LinkedIn](https://www.linkedin.com/in/sulthan-zahran-ui), [Email](mailto:zsulthan9@gmail.com)
 
 ## Recruiter copilot
 
-Paste a job description or pick a sample role at [zahranm.cloud/recruit/](https://zahranm.cloud/recruit/) for a short pitch grounded in my work profile ([source](https://github.com/SulthanZahran1/jd-pitcher)).
+Paste a job description or pick a sample role at [zahranm.dev/recruit/](https://zahranm.dev/recruit/) for a short pitch grounded in my work profile ([source](https://github.com/SulthanZahran1/jd-pitcher)).
 
 ## Selected work
 
@@ -45,7 +45,7 @@ Links: [rust_mutant](https://github.com/SulthanZahran1/rust_mutant), [crates.io]
 
 Real-time English to Korean voice translator supporting polite 해요체, formal 합쇼체, and auto speech levels. Translates on Deepgram utterance end and speaks clause by clause.
 
-Links: [Live app](https://honjang.zahranm.cloud), [Source](https://github.com/SulthanZahran1/honjang). Stack: FastAPI, Expo, Deepgram, ElevenLabs.
+Links: [Live app](https://honjang.zahranm.dev), [Source](https://github.com/SulthanZahran1/honjang). Stack: FastAPI, Expo, Deepgram, ElevenLabs.
 
 ### Smart-factory software (LG Sinarmas, EV battery plant)
 
@@ -68,50 +68,50 @@ Earlier and education:
 - **Research assistant**, FAAN Lab, Universitas Indonesia (Oct 2023 to Mar 2024). Built a MATLAB real-time spectroscopy acquisition and analysis app.
 - **B.Sc. Physics, Instrumentation**, Universitas Indonesia (2019 to 2023). Placed 4th at IndySCC22 HPC as the only team from Southeast Asia, and led programming for the UI Robotics Team.
 
-Full history: [CV (PDF)](https://zahranm.cloud/cv.pdf).
+Full history: [CV (PDF)](https://zahranm.dev/cv.pdf).
 
-## Projects on zahranm.cloud
+## Projects on zahranm.dev
 
 Self-hosted public builds. Gated demos are available on request.
 
 | Property | Description | Status | Source |
 | --- | --- | --- | --- |
-| [honjang](https://honjang.zahranm.cloud) | English to Korean real-time voice translator with speech levels | live | [source](https://github.com/SulthanZahran1/honjang) |
-| [recruit](https://zahranm.cloud/recruit/) | Job description pitch generator grounded in my work profile | live | [source](https://github.com/SulthanZahran1/jd-pitcher) |
-| [relay](https://relay.zahranm.cloud) | Event-driven CRM with AI workflows | live | |
-| [teach](https://teach.zahranm.cloud) | Course on building an AI agent loop from scratch | live | |
-| [wiki](https://wiki.zahranm.cloud) | LLM-compiled wiki and knowledge graph over 556 public LGES posts | on request | [source](https://github.com/SulthanZahran1/lgensol-wiki) |
-| [cv-search](https://cv-search.zahranm.cloud) | Resume search with Gemini extraction and LLM rerank | on request | [source](https://github.com/SulthanZahran1/cv-search-prototype) |
+| [honjang](https://honjang.zahranm.dev) | English to Korean real-time voice translator with speech levels | live | [source](https://github.com/SulthanZahran1/honjang) |
+| [recruit](https://zahranm.dev/recruit/) | Job description pitch generator grounded in my work profile | live | [source](https://github.com/SulthanZahran1/jd-pitcher) |
+| [relay](https://relay.zahranm.dev) | Event-driven CRM with AI workflows | live | |
+| [teach](https://teach.zahranm.dev) | Course on building an AI agent loop from scratch | live | |
+| [wiki](https://wiki.zahranm.dev) | LLM-compiled wiki and knowledge graph over 556 public LGES posts | on request | [source](https://github.com/SulthanZahran1/lgensol-wiki) |
+| [cv-search](https://cv-search.zahranm.dev) | Resume search with Gemini extraction and LLM rerank | on request | [source](https://github.com/SulthanZahran1/cv-search-prototype) |
 
 More builds:
 
 | Property | Description | Status | Source |
 | --- | --- | --- | --- |
-| [emrisearch](https://emrisearch.zahranm.cloud) | GUI for extreme-mass-ratio-inspiral search runs | live | [source](https://github.com/SulthanZahran1/emrisearch-gui) |
-| [aquaflow](https://aquaflow.zahranm.cloud) | Prepaid smart water metering across three roles | live | |
-| [dcim](https://dcim.zahranm.cloud) | Data-center infrastructure management on NetBox and React | on request | |
-| [hkbp](https://hkbp.zahranm.cloud) | Church admin system in Vue and Go with self-hosted OIDC | on request | [source](https://github.com/SulthanZahran1/hkbp-jatinegara) |
+| [emrisearch](https://emrisearch.zahranm.dev) | GUI for extreme-mass-ratio-inspiral search runs | live | [source](https://github.com/SulthanZahran1/emrisearch-gui) |
+| [aquaflow](https://aquaflow.zahranm.dev) | Prepaid smart water metering across three roles | live | |
+| [dcim](https://dcim.zahranm.dev) | Data-center infrastructure management on NetBox and React | on request | |
+| [hkbp](https://hkbp.zahranm.dev) | Church admin system in Vue and Go with self-hosted OIDC | on request | [source](https://github.com/SulthanZahran1/hkbp-jatinegara) |
 
 ## Writing
 
-Notes and essays live on [blog.zahranm.cloud](https://blog.zahranm.cloud).
+Notes and essays live on [blog.zahranm.dev](https://blog.zahranm.dev).
 
 ## Contact
 
 Building agents that touch real systems, or hiring someone who does? Email is the fastest way to reach me. I read every message myself.
 
 - Email: zsulthan9@gmail.com
-- CV (PDF): https://zahranm.cloud/cv.pdf
+- CV (PDF): https://zahranm.dev/cv.pdf
 - GitHub: https://github.com/SulthanZahran1
 - LinkedIn: https://www.linkedin.com/in/sulthan-zahran-ui
-- Recruiter copilot: https://zahranm.cloud/recruit/
+- Recruiter copilot: https://zahranm.dev/recruit/
 
 ## Sitemap
 
-- [Home](https://zahranm.cloud/)
-- [About](https://zahranm.cloud/about)
-- [Contact](https://zahranm.cloud/contact)
-- [Privacy](https://zahranm.cloud/privacy)
-- [Recruiter copilot](https://zahranm.cloud/recruit/)
-- [llms.txt](https://zahranm.cloud/llms.txt)
-- [XML sitemap](https://zahranm.cloud/sitemap.xml)
+- [Home](https://zahranm.dev/)
+- [About](https://zahranm.dev/about)
+- [Contact](https://zahranm.dev/contact)
+- [Privacy](https://zahranm.dev/privacy)
+- [Recruiter copilot](https://zahranm.dev/recruit/)
+- [llms.txt](https://zahranm.dev/llms.txt)
+- [XML sitemap](https://zahranm.dev/sitemap.xml)

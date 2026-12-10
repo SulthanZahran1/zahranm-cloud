@@ -1,22 +1,22 @@
 {
-  "name": "zahranm.cloud agent skills",
+  "name": "zahranm.dev agent skills",
   "version": "1.0.0",
-  "description": "Public navigation and context skills for the zahranm.cloud personal project hub.",
+  "description": "Public navigation and context skills for the zahranm.dev personal project hub.",
   "skills": [
     {
       "name": "site-overview",
       "description": "Use when an agent needs identity, background, or work context for Sulthan Zahran Ma'ruf, an AI engineer building agents and the infrastructure they need in production.",
-      "url": "https://zahranm.cloud/about"
+      "url": "https://zahranm.dev/about"
     },
     {
       "name": "project-directory",
       "description": "Use when an agent needs to browse Sulthan Zahran Ma'ruf's public projects and destinations.",
-      "url": "https://zahranm.cloud/llms.txt"
+      "url": "https://zahranm.dev/llms.txt"
     },
     {
       "name": "recruiter-copilot",
       "description": "Use when an agent needs the public recruiter pitch generator.",
-      "url": "https://zahranm.cloud/recruit"
+      "url": "https://zahranm.dev/recruit"
     }
   ]
 }
