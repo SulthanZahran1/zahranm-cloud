@@ -10,28 +10,28 @@ This is a personal project hub. It is not an API, MCP server, commerce surface, 
 
 ## Key pages
 
-- [Home](https://zahranm.cloud/): selected work, experience, writing, contact, and project index ([markdown](https://zahranm.cloud/index.md))
-- [About](https://zahranm.cloud/about): bio, agent work, and background
-- [Contact](https://zahranm.cloud/contact): email and public profiles
-- [CV](https://zahranm.cloud/cv.pdf): one-page CV (PDF)
-- [Privacy](https://zahranm.cloud/privacy): data and external-service notes
-- [Agent instructions](https://zahranm.cloud/agent-instructions.md): machine-readable usage guide
-- [Recruiter copilot](https://zahranm.cloud/recruit): public recruiter pitch generator
+- [Home](https://zahranm.dev/): selected work, experience, writing, contact, and project index ([markdown](https://zahranm.dev/index.md))
+- [About](https://zahranm.dev/about): bio, agent work, and background
+- [Contact](https://zahranm.dev/contact): email and public profiles
+- [CV](https://zahranm.dev/cv.pdf): one-page CV (PDF)
+- [Privacy](https://zahranm.dev/privacy): data and external-service notes
+- [Agent instructions](https://zahranm.dev/agent-instructions.md): machine-readable usage guide
+- [Recruiter copilot](https://zahranm.dev/recruit): public recruiter pitch generator
 
 ## Projects
 
 Status in brackets, as shown on the home page index. Gated demos are available on request.
 
-- [honjang](https://honjang.zahranm.cloud): English–Korean real-time voice translator with honorifics [live] ([source](https://github.com/SulthanZahran1/honjang))
-- [Recruiter copilot](https://zahranm.cloud/recruit): LLM pitch generator: job description in, evidence-grounded pitch out [live] ([source](https://github.com/SulthanZahran1/jd-pitcher))
-- [relay](https://relay.zahranm.cloud): AI-native CRM on an event-driven workflow engine [live]
-- [teach](https://teach.zahranm.cloud): Course: build an agent harness from scratch [live]
-- [wiki](https://wiki.zahranm.cloud): LLM-compiled wiki with chat and a knowledge graph, from 556 public LGES posts [on request] ([source](https://github.com/SulthanZahran1/lgensol-wiki))
-- [cv-search](https://cv-search.zahranm.cloud): Résumé search: Gemini extraction, lexical + skill scoring, LLM rerank [on request] ([source](https://github.com/SulthanZahran1/cv-search-prototype))
-- [emrisearch](https://emrisearch.zahranm.cloud): GUI for extreme-mass-ratio-inspiral search runs [live] ([source](https://github.com/SulthanZahran1/emrisearch-gui))
-- [aquaflow](https://aquaflow.zahranm.cloud): Prepaid smart water metering, three roles [live]
-- [dcim](https://dcim.zahranm.cloud): Data-center infrastructure management on NetBox + React [on request]
-- [hkbp](https://hkbp.zahranm.cloud): Church admin system: Laravel → Vue + Go, self-hosted OIDC [on request] ([source](https://github.com/SulthanZahran1/hkbp-jatinegara))
+- [honjang](https://honjang.zahranm.dev): English–Korean real-time voice translator with honorifics [live] ([source](https://github.com/SulthanZahran1/honjang))
+- [Recruiter copilot](https://zahranm.dev/recruit): LLM pitch generator: job description in, evidence-grounded pitch out [live] ([source](https://github.com/SulthanZahran1/jd-pitcher))
+- [relay](https://relay.zahranm.dev): AI-native CRM on an event-driven workflow engine [live]
+- [teach](https://teach.zahranm.dev): Course: build an agent harness from scratch [live]
+- [wiki](https://wiki.zahranm.dev): LLM-compiled wiki with chat and a knowledge graph, from 556 public LGES posts [on request] ([source](https://github.com/SulthanZahran1/lgensol-wiki))
+- [cv-search](https://cv-search.zahranm.dev): Résumé search: Gemini extraction, lexical + skill scoring, LLM rerank [on request] ([source](https://github.com/SulthanZahran1/cv-search-prototype))
+- [emrisearch](https://emrisearch.zahranm.dev): GUI for extreme-mass-ratio-inspiral search runs [live] ([source](https://github.com/SulthanZahran1/emrisearch-gui))
+- [aquaflow](https://aquaflow.zahranm.dev): Prepaid smart water metering, three roles [live]
+- [dcim](https://dcim.zahranm.dev): Data-center infrastructure management on NetBox + React [on request]
+- [hkbp](https://hkbp.zahranm.dev): Church admin system: Laravel → Vue + Go, self-hosted OIDC [on request] ([source](https://github.com/SulthanZahran1/hkbp-jatinegara))
 
 ## Open source
 
@@ -41,5 +41,5 @@ Status in brackets, as shown on the home page index. Gated demos are available o
 
 ## Sitemap
 
-- [XML sitemap](https://zahranm.cloud/sitemap.xml)
-- [Markdown sitemap](https://zahranm.cloud/sitemap.md)
+- [XML sitemap](https://zahranm.dev/sitemap.xml)
+- [Markdown sitemap](https://zahranm.dev/sitemap.md)

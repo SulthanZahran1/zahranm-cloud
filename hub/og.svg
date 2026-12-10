@@ -6,7 +6,7 @@
     <rect width="40" height="40" rx="8" fill="#16171a"/>
     <path d="M7.5 27.5V12.5h7.5v15h7.5V12.5h10" fill="none" stroke="#34d399" stroke-width="4"/>
   </g>
-  <text x="128" y="89" fill="#16171a" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24">zahranm.cloud</text>
+  <text x="128" y="89" fill="#16171a" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24">zahranm.dev</text>
   <line x1="72" y1="140" x2="1128" y2="140" stroke="#16171a" stroke-width="2"/>
   <circle cx="79" cy="185" r="7" fill="#0b7a56"/>
   <text x="100" y="192" fill="#62636b" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" letter-spacing="1.5">SULTHAN ZAHRAN MA'RUF · AI ENGINEER</text>
